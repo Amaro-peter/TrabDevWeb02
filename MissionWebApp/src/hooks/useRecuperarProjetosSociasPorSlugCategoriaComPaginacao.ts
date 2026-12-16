@@ -1,6 +1,6 @@
 import { keepPreviousData, useInfiniteQuery } from "@tanstack/react-query";
 import type { ProjetoSocial } from "../interface/ProjetoSocial";
-import type ResultadoPaginado from "../interface/ResultadoPaginado";
+import type { ResultadoPaginado } from "../interface/ResultadoPaginado";
 import isErrorResponse from "../util/isErrorResponse";
 
 
