@@ -62,7 +62,7 @@ const ProjetoSocialForm = () => {
     const projetoSelecionado = useProjetoSocialStore((s) => s.projetoSocialSelecionado);
 
     const setValoresIniciais = () => {
-        if(projetoSelecionado.id) {
+        if(projetoSelecionado?.id) {
             setValue("nome", projetoSelecionado.nome);
             setValue("descricao", projetoSelecionado.descricao);
             setValue("categoria", projetoSelecionado.categoria.id);
@@ -133,7 +133,7 @@ const ProjetoSocialForm = () => {
             ativo: ativo
         };
 
-        if(projetoSelecionado.id) {
+        if(projetoSelecionado?.id) {
             projetoSocial.id = projetoSelecionado.id;
             alterarProjetoSocial(projetoSocial, {
                 onSuccess: (projetoAlterado: ProjetoSocial) => {
@@ -370,7 +370,7 @@ const ProjetoSocialForm = () => {
                                                 type="submit"
                                                 className="btn btn-primary btn-sm d-fle align-"
                                             >
-                                                {projetoSelecionado.id ? "Alterar Projeto" : "Cadastrar Projeto"}
+                                                {projetoSelecionado?.id ? "Alterar Projeto" : "Cadastrar Projeto"}
                                             </button>
                                         </div>
                                     </div>
